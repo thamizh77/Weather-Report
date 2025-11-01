@@ -1,12 +1,13 @@
-# React + Vite
+🚀 Task Manager App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and efficient Task Manager built with React + Vite to help users organize their workflow with ease.
+It allows you to add, edit, delete, and filter tasks seamlessly, featuring a clean UI, smooth interactions, and persistent data using local storage.
 
-Currently, two official plugins are available:
+🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 View on Vercel : https://movie-project-uyqw.vercel.app/
 
-## Expanding the ESLint configuration
+💻 Repository
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📂 View Source Code
+https://github.com/thamizh77/Weather-Report
